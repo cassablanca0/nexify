@@ -37,7 +37,7 @@ On high-latency (high-ping) servers, broken End Crystals normally linger on your
 
 ## 🔗 Links & Other Projects
 
-* **Modrinth:** [Nexify on Modrinth](https://modrinth.com)
+* **Modrinth:** [Nexify on Modrinth](https://modrinth.com/mod/nexify)
 * **Other Mods:** [Fluorium](https://modrinth.com) — Client-side Entity Culling & Performance Optimizer
 * **Support / Bug Reports:** Discord — `cassablanca0_`
 
