@@ -1,3 +1,5 @@
+![Crystal](https://cdn.modrinth.com/data/mZyV8AbB/images/2b4a4c392b9120ff6372397de05c77f662aae963.webp)
+
 # ⚡ Nexify
 
 **Nexify** is a lightweight, client-side optimization mod built on **Fabric** for smoother End Crystal PvP.
